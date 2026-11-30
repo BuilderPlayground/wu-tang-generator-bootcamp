@@ -4,6 +4,11 @@ A Wu-Tang-inspired name generator that gives you a custom name based on your ans
 
 The app uses your most common answer category to determine the type of name you receive, then randomly combines a first and last name from that category.
 
+## Live Demo
+
+[Try the Wu-Tang Name Generator](https://wu-tang-name-generator-es7d.onrender.com)
+
+
 ![Wu-Tang Name Generator](img/wu-tang-name-generator.png)
 
 ## How to Play
